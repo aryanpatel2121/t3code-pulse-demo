@@ -1,1 +1,41 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><title>PulseFlow</title></head><body><main><h1>PulseFlow</h1></main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PulseFlow — Focus Workspace</title>
+  <style>
+    :root { --bg:#0b0c0e; --card:#14161a; --ink:#f5f6f8; --muted:#9aa0a6; --lime:#c8ff3d; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--ink); font-family:Inter,system-ui,sans-serif; line-height:1.5; }
+    section, footer { max-width:980px; margin:0 auto; padding:56px 24px; }
+    .badge { display:inline-block; padding:4px 12px; border-radius:999px; background:rgba(200,255,61,.12); color:var(--lime); font-size:13px; font-weight:600; }
+    h1 { font-size:48px; line-height:1.1; margin:16px 0; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; }
+    .card { background:var(--card); border:1px solid #242830; border-radius:14px; padding:20px; }
+    .price { font-size:32px; font-weight:700; color:var(--lime); margin:8px 0; }
+    footer { color:var(--muted); border-top:1px solid #242830; font-size:14px; }
+  </style>
+</head>
+<body>
+  <section id="hero">
+    <span class="badge">PulseFlow 2.0</span>
+    <h1>Ship deep work without context switching.</h1>
+    <p>One quiet workspace for sprints, focus timers, and daily reviews.</p>
+  </section>
+  <section id="features">
+    <div class="grid">
+      <div class="card"><h3>Focus Blocks</h3><p>Lock distractions out during 50-minute cycles.</p></div>
+      <div class="card"><h3>Async Handoffs</h3><p>Leave crisp end-of-day notes for your team.</p></div>
+      <div class="card"><h3>Keyboard First</h3><p>Navigate every view in milliseconds.</p></div>
+    </div>
+  </section>
+  <section id="pricing">
+    <div class="grid">
+      <div class="card"><h3>Starter</h3><div class="price">$0</div><p>Core timers and personal boards.</p></div>
+      <div class="card"><h3>Pro</h3><div class="price">$12/mo</div><p>Team sync and automated digests.</p></div>
+    </div>
+  </section>
+  <footer id="footer">PulseFlow · Built for calm, high-output teams.</footer>
+</body>
+</html>
